@@ -89,8 +89,7 @@
                     <h2>Engineering approach</h2>
 
                     <p>
-                        Developed CAD assemblies with attention to structural loads, rotor speed control and manufacturability. Variable pitch is intended to allow adjustment of blade angle.
-                    </p>
+                        The turbine was designed in Fusion 360 with consideration for structural loading, aerodynamic performance, rotor speed control, safety factors, and manufacturability. The variable-pitch mechanism is intended to regulate rotor speed and power output by adjusting the blade pitch angle as wind conditions change. The design also considers reducing aerodynamic loads during extreme wind conditions to protect the turbine's structural components.                    </p>
 
                 </section>
 
@@ -102,7 +101,182 @@
                     <h2>Engineering principles</h2>
 
                     <p>
-                        Available wind power = 0.5 × air density × swept area × wind speed³. Actual output also depends on power coefficient and drivetrain efficiency.
+                        
+<!-- ENGINEERING PRINCIPLES -->
+
+<section class="panel">
+
+    <h2>Engineering principles</h2>
+
+    <p>
+        The power available in wind is proportional to the cube of
+        wind speed. This means that doubling the wind speed increases
+        the available power by a factor of eight, while tripling the
+        wind speed increases it by a factor of 27.
+    </p>
+
+    <h3>Wind power calculations</h3>
+
+    <p>
+        <strong>Available wind power:</strong>
+        P = 0.5 × ρ × A × v³
+    </p>
+
+    <p>
+        <strong>Estimated electrical power:</strong>
+        P = 0.5 × ρ × A × v³ × Cp × η
+    </p>
+
+    <ul>
+        <li>ρ = Air density (1.225 kg/m³)</li>
+        <li>A = Rotor swept area (14.30 m²)</li>
+        <li>v = Wind speed (m/s)</li>
+        <li>Cp = Power coefficient (assumed 0.35)</li>
+        <li>η = Drivetrain and electrical efficiency (assumed 0.85)</li>
+    </ul>
+
+    <p>
+        With an approximate rotor diameter of 14 feet, the turbine
+        has a swept area of approximately 14.30 square meters.
+        The Betz limit establishes that a wind turbine can theoretically
+        extract no more than 59.3% of the power available in the wind.
+    </p>
+
+
+    <!-- WIND POWER COMPARISON TABLE -->
+
+    <h3>Power potential at different wind speeds</h3>
+
+    <div class="tablewrap">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Wind speed (mph)</th>
+                    <th>Available wind power (W)</th>
+                    <th>Betz limit (W)</th>
+                    <th>Estimated electrical potential (W)</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>5</td>
+                    <td>98</td>
+                    <td>58</td>
+                    <td>29</td>
+                </tr>
+
+                <tr>
+                    <td>10</td>
+                    <td>783</td>
+                    <td>464</td>
+                    <td>233</td>
+                </tr>
+
+                <tr>
+                    <td>15</td>
+                    <td>2,641</td>
+                    <td>1,565</td>
+                    <td>786</td>
+                </tr>
+
+                <tr>
+                    <td>20</td>
+                    <td>6,261</td>
+                    <td>3,710</td>
+                    <td>1,863</td>
+                </tr>
+
+                <tr>
+                    <td>25</td>
+                    <td>12,228</td>
+                    <td>7,246</td>
+                    <td>3,638</td>
+                </tr>
+
+                <tr>
+                    <td>30</td>
+                    <td>21,129</td>
+                    <td>12,521</td>
+                    <td>6,286</td>
+                </tr>
+
+                <tr>
+                    <td>35</td>
+                    <td>33,553</td>
+                    <td>19,883</td>
+                    <td>9,982</td>
+                </tr>
+
+                <tr>
+                    <td>40</td>
+                    <td>50,084</td>
+                    <td>29,680</td>
+                    <td>14,900</td>
+                </tr>
+
+                <tr>
+                    <td>45</td>
+                    <td>71,311</td>
+                    <td>42,259</td>
+                    <td>21,215</td>
+                </tr>
+
+                <tr>
+                    <td>50</td>
+                    <td>97,821</td>
+                    <td>57,968</td>
+                    <td>29,102</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+    <!-- RATED POWER AND VARIABLE PITCH CONTROL -->
+
+    <h3>Rated power and variable-pitch control</h3>
+
+    <p>
+        Based on the assumed power coefficient and electrical
+        efficiency, the turbine could theoretically reach its
+        target electrical output of 2 kW at a wind speed of
+        approximately 20.5 mph.
+    </p>
+
+    <p>
+        As wind speed increases beyond the rated operating point,
+        the variable-pitch mechanism is intended to adjust the blade
+        angle, reducing aerodynamic energy extraction to regulate
+        rotor speed and electrical output. This is particularly
+        important because of the rapid increase in available power
+        at higher wind speeds.
+    </p>
+
+    <p>
+        During extreme wind conditions, the blades are intended
+        to move toward a feathered position to reduce aerodynamic
+        loading and help protect the turbine's mechanical and
+        electrical components.
+    </p>
+
+    <p class="note">
+        All values are theoretical engineering estimates based on
+        assumed aerodynamic and electrical efficiencies. They do
+        not represent measured performance, verified structural
+        limits, or approved operating wind speeds. Electrical
+        output would be limited by the generator, control system
+        and mechanical design.
+    </p>
+
+</section>
+
                     </p>
 
                 </section>

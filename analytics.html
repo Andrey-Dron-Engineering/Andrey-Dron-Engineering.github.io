@@ -1,1 +1,376 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Manufacturing analytics dashboards | ADE Engineering</title><link rel="stylesheet" href="style.css"><link rel="icon" href="logo.png"></head><body><header><nav><a class="brand" href="index.html"><img src="logo.png" alt="ADE Engineering logo"><strong>ADE ENGINEERING</strong></a><div><a href="index.html#projects">Projects</a><a href="index.html#experience">Experience</a><a href="resume.pdf">Resume</a><a href="mailto:andreyggpr@gmail.com">Contact</a></div></nav><div class="wrap hero"><span class="eyebrow">Professional work · Power BI</span><h1>Manufacturing analytics dashboards</h1><p>Warranty and manufacturing test reporting across five product families.</p></div></header><main class="wrap"><a href="index.html#experience">← Back to portfolio</a><section class="panel"><h2>Purpose and my contribution</h2><p>I developed Power BI reports to connect warranty activity, shipments, failure categories and manufacturing test results. Reports were used in weekly meetings, including a dashboard requested by a customer for meeting presentations. I used Excel, Power Query and DAX to organize data and automate calculations.</p><h2>Documented report collection</h2><div class="tablewrap"><table><thead><tr><th>Product family</th><th>Warranty overview</th><th>Focused warranty</th><th>Manufacturing test report</th></tr></thead><tbody><tr><td>Alternators</td><td>Documented</td><td>Documented</td><td>Documented</td></tr><tr><td>Electronics</td><td>Documented</td><td>Documented</td><td>Not included in supplied archive</td></tr><tr><td>Generators</td><td>Documented</td><td>Documented</td><td>Not included in supplied archive</td></tr><tr><td>Hydraulics</td><td>Documented</td><td>Documented</td><td>Not included in supplied archive</td></tr><tr><td>Starters</td><td>Documented</td><td>Documented</td><td>Documented</td></tr></tbody></table></div><p>Five families; twelve documented report pages in total.</p></section><section class="panel"><h2>Report design</h2><h3>Warranty overview</h3><p>Product-group summaries included claim counts, total paid, unit rate and cost rate. Monthly claims and shipments were presented alongside 12-month rolling measures. Failure-category bars and part-level tables supported drill-down.</p><h3>Focused warranty review</h3><p>A reduced view highlighted part-level claims, shipment quantities, claim rates and costs alongside the most frequent failure categories. This layout was designed to support focused discussion rather than require users to navigate the full report.</p><h3>Manufacturing test analysis</h3><p>Alternator and starter reports included date-range and minimum-run filters, test counts, passing and failing counts, FPY labels, part-level fail rates and error or test-parameter breakdowns. The minimum-run filter helps avoid overemphasizing tiny samples.</p></section><section class="panel redline"><h2>Interactive demonstration</h2><p class="note">Recreated illustration using entirely fictional numbers and generic part identifiers. This is not an original company report or measured company performance.</p><div class="demo"><label>Example product group <select id="family"><option>Alternators</option><option>Electronics</option><option>Generators</option><option>Hydraulics</option><option>Starters</option></select></label><div class="metrics" id="metrics"></div><h3>Example part-level warranty breakdown</h3><div class="tablewrap"><table><thead><tr><th>Part</th><th>Claims</th><th>Shipped</th><th>Rate</th></tr></thead><tbody id="rows"></tbody></table></div><h3>Example failure categories</h3><div id="bars"></div></div></section><section class="panel"><h2>Skills demonstrated</h2><p>Data transformation, report design, DAX measures, quality analysis, stakeholder communication and manufacturing KPI interpretation.</p><p class="note">Original reports contain internal information and are not published. The demonstration above is independently recreated for this portfolio.</p></section><script>const sel=document.getElementById('family');function update(){let k=sel.selectedIndex+1;let r=[["Demo A",12+k*3,600+k*70],["Demo B",8+k,450+k*30],["Demo C",4+k*2,300+k*40]];let c=r.reduce((a,b)=>a+b[1],0),s=r.reduce((a,b)=>a+b[2],0);document.getElementById('metrics').innerHTML=[["Claims",c],["Shipped",s],["Illustrative rate",(100*c/s).toFixed(2)+"%"]].map(x=>`<div class="metric">${x[0]}<strong>${x[1]}</strong></div>`).join('');document.getElementById('rows').innerHTML=r.map(x=>`<tr><td>${x[0]}</td><td>${x[1]}</td><td>${x[2]}</td><td>${(100*x[1]/x[2]).toFixed(2)}%</td></tr>`).join('');document.getElementById('bars').innerHTML=[["Category A",10+k],["Category B",6+k],["Category C",3+k]].map(x=>`<p>${x[0]} <span class="bar" style="width:${x[1]*4}%"></span> ${x[1]}</p>`).join('')}sel.addEventListener('change',update);update();</script></main><footer><div class="wrap">Andrey Dron · ADE Engineering · <a href="mailto:andreyggpr@gmail.com">Contact</a></div></footer></body></html>
+
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <title>Manufacturing analytics dashboards | ADE Engineering</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo.png">
+
+</head>
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+
+    <header>
+
+        <nav>
+
+            <a class="brand" href="index.html">
+                <img src="logo.png" alt="ADE Engineering logo">
+                <strong>ADE ENGINEERING</strong>
+            </a>
+
+            <div>
+                <a href="index.html#projects">Projects</a>
+                <a href="index.html#experience">Experience</a>
+                <a href="resume.pdf">Resume</a>
+                <a href="mailto:andreyggpr@gmail.com">Contact</a>
+            </div>
+
+        </nav>
+
+
+        <!-- PROJECT TITLE AND INTRODUCTION -->
+
+        <div class="wrap hero">
+
+            <span class="eyebrow">
+                Professional work · Power BI
+            </span>
+
+            <h1>Manufacturing analytics dashboards</h1>
+
+            <p>
+                Warranty and manufacturing test reporting across five product families.
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <!-- MAIN PROJECT CONTENT -->
+
+    <main class="wrap">
+
+        <a href="index.html#experience">← Back to portfolio</a>
+
+
+        <!-- PURPOSE AND MY CONTRIBUTION -->
+
+        <section class="panel">
+
+            <h2>Purpose and my contribution</h2>
+
+            <p>
+                I developed Power BI reports to connect warranty activity, shipments, failure categories and manufacturing test results. Reports were used in weekly meetings, including a dashboard requested by a customer for meeting presentations. I used Excel, Power Query and DAX to organize data and automate calculations.
+            </p>
+
+
+            <!-- DOCUMENTED REPORT COLLECTION -->
+
+            <h2>Documented report collection</h2>
+
+            <div class="tablewrap">
+
+                <table>
+
+                    <!-- TABLE HEADINGS -->
+
+                    <thead>
+                        <tr>
+                            <th>Product family</th>
+                            <th>Warranty overview</th>
+                            <th>Focused warranty</th>
+                            <th>Manufacturing test report</th>
+                        </tr>
+                    </thead>
+
+
+                    <!-- TABLE CONTENTS -->
+
+                    <tbody>
+
+                        <tr>
+                            <td>Alternators</td>
+                            <td>Documented</td>
+                            <td>Documented</td>
+                            <td>Documented</td>
+                        </tr>
+
+                        <tr>
+                            <td>Electronics</td>
+                            <td>Documented</td>
+                            <td>Documented</td>
+                            <td>Not included in supplied archive</td>
+                        </tr>
+
+                        <tr>
+                            <td>Generators</td>
+                            <td>Documented</td>
+                            <td>Documented</td>
+                            <td>Not included in supplied archive</td>
+                        </tr>
+
+                        <tr>
+                            <td>Hydraulics</td>
+                            <td>Documented</td>
+                            <td>Documented</td>
+                            <td>Not included in supplied archive</td>
+                        </tr>
+
+                        <tr>
+                            <td>Starters</td>
+                            <td>Documented</td>
+                            <td>Documented</td>
+                            <td>Documented</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p>
+                Five families; twelve documented report pages in total.
+            </p>
+
+        </section>
+
+
+        <!-- REPORT DESIGN -->
+
+        <section class="panel">
+
+            <h2>Report design</h2>
+
+
+            <!-- WARRANTY OVERVIEW -->
+
+            <h3>Warranty overview</h3>
+
+            <p>
+                Product-group summaries included claim counts, total paid, unit rate and cost rate. Monthly claims and shipments were presented alongside 12-month rolling measures. Failure-category bars and part-level tables supported drill-down.
+            </p>
+
+
+            <!-- FOCUSED WARRANTY REVIEW -->
+
+            <h3>Focused warranty review</h3>
+
+            <p>
+                A reduced view highlighted part-level claims, shipment quantities, claim rates and costs alongside the most frequent failure categories. This layout was designed to support focused discussion rather than require users to navigate the full report.
+            </p>
+
+
+            <!-- MANUFACTURING TEST ANALYSIS -->
+
+            <h3>Manufacturing test analysis</h3>
+
+            <p>
+                Alternator and starter reports included date-range and minimum-run filters, test counts, passing and failing counts, FPY labels, part-level fail rates and error or test-parameter breakdowns. The minimum-run filter helps avoid overemphasizing tiny samples.
+            </p>
+
+        </section>
+
+
+        <!-- INTERACTIVE DASHBOARD DEMONSTRATION -->
+
+        <section class="panel redline">
+
+            <h2>Interactive demonstration</h2>
+
+            <p class="note">
+                Recreated illustration using entirely fictional numbers and generic part identifiers. This is not an original company report or measured company performance.
+            </p>
+
+            <div class="demo">
+
+
+                <!-- PRODUCT GROUP DROPDOWN -->
+
+                <label>
+
+                    Example product group
+
+                    <select id="family">
+                        <option>Alternators</option>
+                        <option>Electronics</option>
+                        <option>Generators</option>
+                        <option>Hydraulics</option>
+                        <option>Starters</option>
+                    </select>
+
+                </label>
+
+
+                <!-- SUMMARY METRICS -->
+
+                <div class="metrics" id="metrics"></div>
+
+
+                <!-- PART-LEVEL WARRANTY TABLE -->
+
+                <h3>Example part-level warranty breakdown</h3>
+
+                <div class="tablewrap">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Part</th>
+                                <th>Claims</th>
+                                <th>Shipped</th>
+                                <th>Rate</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="rows"></tbody>
+
+                    </table>
+
+                </div>
+
+
+                <!-- FAILURE CATEGORY BAR CHART -->
+
+                <h3>Example failure categories</h3>
+
+                <div id="bars"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SKILLS DEMONSTRATED -->
+
+        <section class="panel">
+
+            <h2>Skills demonstrated</h2>
+
+            <p>
+                Data transformation, report design, DAX measures, quality analysis, stakeholder communication and manufacturing KPI interpretation.
+            </p>
+
+            <p class="note">
+                Original reports contain internal information and are not published. The demonstration above is independently recreated for this portfolio.
+            </p>
+
+        </section>
+
+
+        <!-- INTERACTIVE DEMONSTRATION JAVASCRIPT -->
+        <!-- This section controls the dashboard calculations. -->
+
+        <script>
+
+            const sel = document.getElementById('family');
+
+            function update() {
+
+                // Determine the selected product group
+
+                let k = sel.selectedIndex + 1;
+
+
+                // Generate fictional demonstration data
+
+                let r = [
+                    ["Demo A", 12 + k * 3, 600 + k * 70],
+                    ["Demo B", 8 + k, 450 + k * 30],
+                    ["Demo C", 4 + k * 2, 300 + k * 40]
+                ];
+
+
+                // Calculate total claims and shipments
+
+                let c = r.reduce((a, b) => a + b[1], 0);
+                let s = r.reduce((a, b) => a + b[2], 0);
+
+
+                // Update summary metrics
+
+                document.getElementById('metrics').innerHTML = [
+
+                    ["Claims", c],
+
+                    ["Shipped", s],
+
+                    ["Illustrative rate", (100 * c / s).toFixed(2) + "%"]
+
+                ].map(x =>
+
+                    `<div class="metric">${x[0]}<strong>${x[1]}</strong></div>`
+
+                ).join('');
+
+
+                // Update part-level warranty table
+
+                document.getElementById('rows').innerHTML = r.map(x =>
+
+                    `<tr><td>${x[0]}</td><td>${x[1]}</td><td>${x[2]}</td><td>${(100 * x[1] / x[2]).toFixed(2)}%</td></tr>`
+
+                ).join('');
+
+
+                // Update failure category bar chart
+
+                document.getElementById('bars').innerHTML = [
+
+                    ["Category A", 10 + k],
+
+                    ["Category B", 6 + k],
+
+                    ["Category C", 3 + k]
+
+                ].map(x =>
+
+                    `<p>${x[0]} <span class="bar" style="width:${x[1] * 4}%"></span> ${x[1]}</p>`
+
+                ).join('');
+
+            }
+
+
+            // Update dashboard when the product group changes
+
+            sel.addEventListener('change', update);
+
+
+            // Initialize the dashboard when the page opens
+
+            update();
+
+        </script>
+
+    </main>
+
+
+    <!-- WEBSITE FOOTER -->
+
+    <footer>
+
+        <div class="wrap">
+
+            Andrey Dron · ADE Engineering ·
+
+            <a href="mailto:andreyggpr@gmail.com">Contact</a>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

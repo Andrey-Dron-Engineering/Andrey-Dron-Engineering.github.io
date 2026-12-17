@@ -1,0 +1,24 @@
+ADE ENGINEERING PORTFOLIO - VERSION 4
+Base: user-supplied GitHub repository ZIP (Andrey-Dron-Engineering.github.io-main.zip).
+
+ADDED
+- Power BI report gallery on analytics.html: five collections, 12 preview pages, open/download PDF and expand-to-preview functionality.
+- Five newly reconstructed redacted layout PDFs and 12 matching JPG previews. These are NOT original Power BI exports; all underlying internal data is withheld. The previously supplied Power BI and Power BI - Censored files are byte-identical and disclose internal information. Original files are not included.
+- This changelog.
+
+MODIFIED
+- analytics.html: appended report gallery before interactive demonstration. All pre-existing content and code retained.
+- style.css: appended gallery-specific styles; existing rules retained.
+- wind.html: removed duplicate Engineering principles wrapper/heading and orphan closing tags; preserved all engineering content and calculator code.
+- UPDATE-GUIDE.txt: appended V4 report maintenance instructions.
+
+PRESERVED
+- All other original files byte-for-byte, including index.html and your homepage edits, bike.html, clock.html, prediction.html, quality.html, solar.html, resume.pdf, logo.png, all original project JPGs and README.md.
+- All existing links and interactive demonstrations.
+- Existing QR code and permanent URL: https://andrey-dron-engineering.github.io/
+
+REMOVED
+- No website files removed. No need to delete existing GitHub files when installing V4.
+
+PUBLICATION NOTE
+Review the report layouts and obtain any employer approvals required before making them public. The PDF resume includes contact information. The archive contains only website-ready assets, not the confidential original work archive.

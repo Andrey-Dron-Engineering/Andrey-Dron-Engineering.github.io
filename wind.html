@@ -100,20 +100,30 @@
 
                     <h2>Engineering principles</h2>
 
-                    <p>
-                        
-<!-- ENGINEERING PRINCIPLES -->
+<!-- ================================================== -->
+<!-- ENGINEERING PRINCIPLES                             -->
+<!-- ================================================== -->
 
 <section class="panel">
 
     <h2>Engineering principles</h2>
 
     <p>
-        The power available in wind is proportional to the cube of
-        wind speed. This means that doubling the wind speed increases
-        the available power by a factor of eight, while tripling the
-        wind speed increases it by a factor of 27.
+        The power available in wind is proportional to the cube
+        of wind speed. Doubling the wind speed increases the
+        available power by a factor of eight, while tripling
+        the wind speed increases it by a factor of 27.
     </p>
+
+    <p>
+        The turbine has an approximate rotor diameter of 14 feet.
+        The variable-pitch mechanism is intended to regulate
+        aerodynamic energy extraction, rotor speed and electrical
+        output as wind conditions change.
+    </p>
+
+
+    <!-- WIND POWER EQUATIONS -->
 
     <h3>Wind power calculations</h3>
 
@@ -123,29 +133,19 @@
     </p>
 
     <p>
+        <strong>Theoretical maximum mechanical power:</strong>
+        P = 0.5 × ρ × A × v³ × 0.593
+    </p>
+
+    <p>
         <strong>Estimated electrical power:</strong>
         P = 0.5 × ρ × A × v³ × Cp × η
     </p>
 
-    <ul>
-        <li>ρ = Air density (1.225 kg/m³)</li>
-        <li>A = Rotor swept area (14.30 m²)</li>
-        <li>v = Wind speed (m/s)</li>
-        <li>Cp = Power coefficient (assumed 0.35)</li>
-        <li>η = Drivetrain and electrical efficiency (assumed 0.85)</li>
-    </ul>
 
-    <p>
-        With an approximate rotor diameter of 14 feet, the turbine
-        has a swept area of approximately 14.30 square meters.
-        The Betz limit establishes that a wind turbine can theoretically
-        extract no more than 59.3% of the power available in the wind.
-    </p>
+    <!-- DESIGN ASSUMPTIONS -->
 
-
-    <!-- WIND POWER COMPARISON TABLE -->
-
-    <h3>Power potential at different wind speeds</h3>
+    <h3>Calculation assumptions</h3>
 
     <div class="tablewrap">
 
@@ -153,83 +153,51 @@
 
             <thead>
                 <tr>
-                    <th>Wind speed (mph)</th>
-                    <th>Available wind power (W)</th>
-                    <th>Betz limit (W)</th>
-                    <th>Estimated electrical potential (W)</th>
+                    <th>Parameter</th>
+                    <th>Value</th>
                 </tr>
             </thead>
 
             <tbody>
 
                 <tr>
-                    <td>5</td>
-                    <td>98</td>
-                    <td>58</td>
-                    <td>29</td>
+                    <td>Rotor diameter</td>
+                    <td>14 ft</td>
                 </tr>
 
                 <tr>
-                    <td>10</td>
-                    <td>783</td>
-                    <td>464</td>
-                    <td>233</td>
+                    <td>Rotor swept area</td>
+                    <td>14.30 m²</td>
                 </tr>
 
                 <tr>
-                    <td>15</td>
-                    <td>2,641</td>
-                    <td>1,565</td>
-                    <td>786</td>
+                    <td>Air density (ρ)</td>
+                    <td>1.225 kg/m³</td>
                 </tr>
 
                 <tr>
-                    <td>20</td>
-                    <td>6,261</td>
-                    <td>3,710</td>
-                    <td>1,863</td>
+                    <td>Betz limit</td>
+                    <td>59.3%</td>
                 </tr>
 
                 <tr>
-                    <td>25</td>
-                    <td>12,228</td>
-                    <td>7,246</td>
-                    <td>3,638</td>
+                    <td>Assumed power coefficient (Cp)</td>
+                    <td>35%</td>
                 </tr>
 
                 <tr>
-                    <td>30</td>
-                    <td>21,129</td>
-                    <td>12,521</td>
-                    <td>6,286</td>
+                    <td>Assumed electrical and drivetrain efficiency (η)</td>
+                    <td>85%</td>
                 </tr>
 
                 <tr>
-                    <td>35</td>
-                    <td>33,553</td>
-                    <td>19,883</td>
-                    <td>9,982</td>
+                    <td>Combined assumed efficiency</td>
+                    <td>29.75%</td>
                 </tr>
 
                 <tr>
-                    <td>40</td>
-                    <td>50,084</td>
-                    <td>29,680</td>
-                    <td>14,900</td>
-                </tr>
-
-                <tr>
-                    <td>45</td>
-                    <td>71,311</td>
-                    <td>42,259</td>
-                    <td>21,215</td>
-                </tr>
-
-                <tr>
-                    <td>50</td>
-                    <td>97,821</td>
-                    <td>57,968</td>
-                    <td>29,102</td>
+                    <td>Target rated output</td>
+                    <td>2,000 W</td>
                 </tr>
 
             </tbody>
@@ -239,41 +207,485 @@
     </div>
 
 
-    <!-- RATED POWER AND VARIABLE PITCH CONTROL -->
+    <!-- ================================================== -->
+    <!-- INTERACTIVE WIND POWER CALCULATOR                   -->
+    <!-- ================================================== -->
+
+    <h3>Interactive wind power calculator</h3>
+
+    <p>
+        Adjust the wind speed below to explore how wind velocity
+        affects the available energy, theoretical maximum power
+        and estimated electrical power potential.
+    </p>
+
+    <div class="demo">
+
+        <!-- MANUAL WIND SPEED INPUT -->
+
+        <label>
+
+            Wind speed (mph):
+
+            <input
+                id="windSpeed"
+                type="number"
+                min="0"
+                max="150"
+                step="0.1"
+                value="10"
+            >
+
+        </label>
+
+
+        <!-- WIND SPEED SLIDER -->
+
+        <input
+            id="windSlider"
+            type="range"
+            min="0"
+            max="150"
+            step="0.1"
+            value="10"
+            aria-label="Wind speed in miles per hour"
+            style="width: 100%; accent-color: #123f66;"
+        >
+
+        <div style="display: flex; justify-content: space-between;">
+
+            <small>0 mph</small>
+            <small>50 mph</small>
+            <small>100 mph</small>
+            <small>150 mph</small>
+
+        </div>
+
+
+        <!-- WIND SPEED CONVERSION -->
+
+        <p>
+            Wind speed in meters per second:
+            <strong id="windMeters">4.47 m/s</strong>
+        </p>
+
+
+        <!-- CALCULATED POWER OUTPUTS -->
+
+        <div class="metrics">
+
+            <div class="metric">
+
+                Available wind power
+
+                <strong id="availablePower">0 W</strong>
+
+                <small>Total incoming wind power</small>
+
+            </div>
+
+            <div class="metric">
+
+                Theoretical maximum
+
+                <strong id="maximumPower">0 W</strong>
+
+                <small>Betz limit — mechanical power</small>
+
+            </div>
+
+        </div>
+
+        <br>
+
+        <div class="metrics">
+
+            <div class="metric">
+
+                Estimated electrical potential
+
+                <strong id="realisticPower">0 W</strong>
+
+                <small>Before generator or control limits</small>
+
+            </div>
+
+            <div class="metric">
+
+                Rating-limited estimate
+
+                <strong id="limitedPower">0 W</strong>
+
+                <small>2 kW target ceiling</small>
+
+            </div>
+
+        </div>
+
+
+        <!-- POWER DISTRIBUTION BAR CHART -->
+
+        <h3 style="margin-top: 24px;">
+            Power distribution
+        </h3>
+
+        <p>
+
+            Available wind power
+
+            <span id="availableLabel"
+                  style="float: right;">
+            </span>
+
+        </p>
+
+        <div style="background: #d8e1ea; border-radius: 6px;">
+
+            <div id="availableBar"
+                 style="height: 14px; background: #94a3b8; border-radius: 6px;">
+            </div>
+
+        </div>
+
+
+        <p style="margin-top: 16px;">
+
+            Theoretical maximum
+
+            <span id="maximumLabel"
+                  style="float: right;">
+            </span>
+
+        </p>
+
+        <div style="background: #d8e1ea; border-radius: 6px;">
+
+            <div id="maximumBar"
+                 style="height: 14px; background: #64748b; border-radius: 6px;">
+            </div>
+
+        </div>
+
+
+        <p style="margin-top: 16px;">
+
+            Estimated electrical potential
+
+            <span id="realisticLabel"
+                  style="float: right;">
+            </span>
+
+        </p>
+
+        <div style="background: #d8e1ea; border-radius: 6px;">
+
+            <div id="realisticBar"
+                 style="height: 14px; background: #2563eb; border-radius: 6px;">
+            </div>
+
+        </div>
+
+
+        <p style="margin-top: 16px;">
+
+            Rating-limited estimate
+
+            <span id="limitedLabel"
+                  style="float: right;">
+            </span>
+
+        </p>
+
+        <div style="background: #d8e1ea; border-radius: 6px;">
+
+            <div id="limitedBar"
+                 style="height: 14px; background: #0e7490; border-radius: 6px;">
+            </div>
+
+        </div>
+
+
+        <!-- OPERATING CONDITION MESSAGE -->
+
+        <p id="windStatus"
+           style="margin-top: 20px; font-weight: 600;">
+        </p>
+
+
+        <!-- RESET BUTTON -->
+
+        <button
+            type="button"
+            onclick="resetWindCalculator()"
+            style="padding: 10px 16px;
+                   background: #123f66;
+                   color: white;
+                   border: none;
+                   border-radius: 8px;
+                   cursor: pointer;">
+
+            Reset to 10 mph
+
+        </button>
+
+    </div>
+
+
+    <!-- ================================================== -->
+    <!-- VARIABLE PITCH CONTROL                             -->
+    <!-- ================================================== -->
 
     <h3>Rated power and variable-pitch control</h3>
 
     <p>
-        Based on the assumed power coefficient and electrical
-        efficiency, the turbine could theoretically reach its
-        target electrical output of 2 kW at a wind speed of
-        approximately 20.5 mph.
+        Based on the assumed aerodynamic and electrical efficiencies,
+        the turbine could theoretically reach its target electrical
+        output of 2 kW at approximately 20.5 mph.
     </p>
 
     <p>
-        As wind speed increases beyond the rated operating point,
-        the variable-pitch mechanism is intended to adjust the blade
-        angle, reducing aerodynamic energy extraction to regulate
-        rotor speed and electrical output. This is particularly
-        important because of the rapid increase in available power
-        at higher wind speeds.
+        Beyond this wind speed, the variable-pitch mechanism is
+        intended to reduce aerodynamic energy extraction by adjusting
+        the blade pitch angle. This helps regulate rotor speed,
+        electrical output and mechanical loading.
     </p>
 
     <p>
         During extreme wind conditions, the blades are intended
         to move toward a feathered position to reduce aerodynamic
-        loading and help protect the turbine's mechanical and
-        electrical components.
+        loading. A complete protection strategy would also require
+        validated braking, shutdown and structural protection systems.
     </p>
 
     <p class="note">
-        All values are theoretical engineering estimates based on
-        assumed aerodynamic and electrical efficiencies. They do
-        not represent measured performance, verified structural
-        limits, or approved operating wind speeds. Electrical
-        output would be limited by the generator, control system
-        and mechanical design.
+        All calculated outputs are theoretical estimates based on
+        assumed efficiencies. Actual power production would depend
+        on rotor performance, generator characteristics, cut-in
+        speed, control systems and operating conditions. The
+        calculator does not establish safe operating speeds or
+        maximum survivable wind speeds. Physical testing has not
+        yet been performed.
     </p>
+
+
+    <!-- ================================================== -->
+    <!-- WIND POWER CALCULATOR JAVASCRIPT                    -->
+    <!-- ================================================== -->
+
+    <script>
+
+        // DESIGN PARAMETERS
+
+        const airDensity = 1.225;
+
+        const rotorDiameterFeet = 14;
+
+        const rotorDiameterMeters =
+            rotorDiameterFeet * 0.3048;
+
+        const rotorRadius =
+            rotorDiameterMeters / 2;
+
+        const sweptArea =
+            Math.PI * rotorRadius ** 2;
+
+        const betzLimit = 16 / 27;
+
+        const powerCoefficient = 0.35;
+
+        const electricalEfficiency = 0.85;
+
+        const ratedPower = 2000;
+
+
+        // FORMAT POWER VALUES
+
+        function formatWindPower(watts) {
+
+            return watts.toLocaleString("en-US", {
+                maximumFractionDigits: 0
+            }) + " W";
+
+        }
+
+
+        // MAIN CALCULATOR FUNCTION
+
+        function calculateWindPower(inputSpeed) {
+
+            // Limit input to 0-150 mph
+
+            let mph = Math.max(
+                0,
+                Math.min(150, Number(inputSpeed) || 0)
+            );
+
+
+            // Synchronize slider and numerical input
+
+            document.getElementById("windSpeed").value = mph;
+
+            document.getElementById("windSlider").value = mph;
+
+
+            // Convert mph to meters per second
+
+            let velocity = mph * 0.44704;
+
+
+            // Calculate total available wind power
+
+            let availablePower =
+                0.5 *
+                airDensity *
+                sweptArea *
+                velocity ** 3;
+
+
+            // Calculate theoretical maximum mechanical power
+
+            let maximumPower =
+                availablePower * betzLimit;
+
+
+            // Calculate estimated electrical potential
+
+            let realisticPower =
+                availablePower *
+                powerCoefficient *
+                electricalEfficiency;
+
+
+            // Apply target power rating ceiling
+
+            let limitedPower =
+                Math.min(realisticPower, ratedPower);
+
+
+            // UPDATE DISPLAYED RESULTS
+
+            document.getElementById("windMeters").textContent =
+                velocity.toFixed(2) + " m/s";
+
+            document.getElementById("availablePower").textContent =
+                formatWindPower(availablePower);
+
+            document.getElementById("maximumPower").textContent =
+                formatWindPower(maximumPower);
+
+            document.getElementById("realisticPower").textContent =
+                formatWindPower(realisticPower);
+
+            document.getElementById("limitedPower").textContent =
+                formatWindPower(limitedPower);
+
+
+            // UPDATE BAR CHART
+
+            const bars = [
+
+                ["available", availablePower],
+
+                ["maximum", maximumPower],
+
+                ["realistic", realisticPower],
+
+                ["limited", limitedPower]
+
+            ];
+
+            bars.forEach(function(item) {
+
+                let name = item[0];
+
+                let power = item[1];
+
+                let percent = availablePower > 0
+                    ? power / availablePower * 100
+                    : 0;
+
+                document.getElementById(name + "Bar").style.width =
+                    percent + "%";
+
+                document.getElementById(name + "Label").textContent =
+                    formatWindPower(power);
+
+            });
+
+
+            // UPDATE OPERATING CONDITION MESSAGE
+
+            const status =
+                document.getElementById("windStatus");
+
+
+            if (mph === 0) {
+
+                status.textContent =
+                    "No available wind power.";
+
+                status.style.color = "#596c80";
+
+            } else if (realisticPower < ratedPower) {
+
+                status.textContent =
+                    "Below the target rated power. Actual generation depends on cut-in speed and system performance.";
+
+                status.style.color = "#123f66";
+
+            } else {
+
+                status.textContent =
+                    "Above the target rated power. Pitch control, braking or shutdown would be required as appropriate. Safe operating limits have not been established.";
+
+                status.style.color = "#c51f36";
+
+            }
+
+        }
+
+
+        // MANUAL INPUT EVENT
+
+        document.getElementById("windSpeed")
+            .addEventListener("input", function() {
+
+                if (this.value !== "") {
+
+                    calculateWindPower(this.value);
+
+                }
+
+            });
+
+
+        // SLIDER INPUT EVENT
+
+        document.getElementById("windSlider")
+            .addEventListener("input", function() {
+
+                calculateWindPower(this.value);
+
+            });
+
+
+        // RESET CALCULATOR
+
+        function resetWindCalculator() {
+
+            calculateWindPower(10);
+
+        }
+
+
+        // INITIALIZE AT DEFAULT WIND SPEED
+
+        calculateWindPower(10);
+
+    </script>
+
+</section>
+
 
 </section>
 

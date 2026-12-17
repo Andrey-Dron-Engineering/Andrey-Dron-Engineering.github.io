@@ -1,3 +1,12 @@
+V6 updates
+- Updated analytics.html to use the newly supplied censored Power BI screenshots for all five product families.
+- Kept the corresponding Power BI PDF exports in the project folder and linked them from the analytics page.
+- Updated the analytics page wording to make it clear the gallery uses real supplied screenshots and PDFs, not recreated or AI-generated dashboard fillers.
+- Updated quality.html with a fuller gauge troubleshooting description based on the new notes.
+- Added a cropped gauge photo centered on the instrument.
+- Added four quality lab remodel photos and organized them as a before/during and finished gallery.
+- Appended small style.css additions for the new quality-page photo grid.
+
 ADE ENGINEERING PORTFOLIO — VERSION 5
 Base: V4, which preserved the user-supplied GitHub repository edits.
 

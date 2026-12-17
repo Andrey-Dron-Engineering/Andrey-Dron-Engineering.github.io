@@ -1,89 +1,1153 @@
-:root{
-  --navy:#0b2740;
-  --navy-2:#123f66;
-  --navy-3:#1d5a88;
-  --red:#c51f36;
-  --sky:#d9e8f5;
-  --bg:#f5f7fa;
-  --surface:#ffffff;
-  --surface-2:#eef3f8;
-  --border:#d8e1ea;
-  --text:#163047;
-  --muted:#596c80;
-  --shadow:0 8px 28px rgba(16,39,61,.08);
-  --radius:16px;
+
+/* ================================================== */
+/* 01. WEBSITE COLORS AND DEFAULT DESIGN SETTINGS      */
+/* ================================================== */
+
+:root {
+
+    /* Main brand colors */
+
+    --navy: #0b2740;
+    --navy-2: #123f66;
+    --navy-3: #1d5a88;
+    --red: #c51f36;
+    --sky: #d9e8f5;
+
+
+    /* Background colors */
+
+    --bg: #f5f7fa;
+    --surface: #ffffff;
+    --surface-2: #eef3f8;
+
+
+    /* Border and text colors */
+
+    --border: #d8e1ea;
+    --text: #163047;
+    --muted: #596c80;
+
+
+    /* Default shadows and rounded corners */
+
+    --shadow: 0 8px 28px rgba(16, 39, 61, .08);
+    --radius: 16px;
+
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0;line-height:1.65}
-a{color:inherit}
-header{background:linear-gradient(120deg,var(--navy),var(--navy-2));color:#fff;position:relative;overflow:hidden}
-header::before{content:"";position:absolute;inset:auto -10% -25% auto;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle at center,rgba(255,255,255,.08),rgba(255,255,255,0) 70%)}
-nav{max-width:1160px;margin:auto;padding:14px 26px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;position:relative;z-index:2}
-nav a{text-decoration:none}
-nav>div{display:flex;gap:24px;flex-wrap:wrap;align-items:center}
-nav>div a{color:rgba(255,255,255,.92);font-weight:600}
-nav>div a:hover{color:#fff}
-.brand{display:flex;align-items:center;gap:12px;letter-spacing:.06em;color:#fff}
-.brand img{width:56px;height:56px;object-fit:contain;border-radius:12px;background:rgba(255,255,255,.06)}
-.brand strong{font-size:1.05rem}
-.wrap{max-width:1160px;margin:auto;padding:28px 26px}
-.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(320px,.85fr);gap:34px;align-items:center;padding-top:38px;padding-bottom:54px;position:relative;z-index:2}
-.hero h1{font-size:clamp(38px,6vw,64px);line-height:1.02;letter-spacing:-.03em;margin:12px 0 18px;max-width:10ch}
-.hero p{max-width:720px;color:#dbe6ef;font-size:1.08rem;margin:0 0 16px}
-.eyebrow,.tag{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800}
-.hero .eyebrow{color:#b7d2ea}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;background:#fff;color:var(--navy);border:1px solid rgba(255,255,255,.22);border-radius:12px;margin:12px 10px 0 0;text-decoration:none;font-weight:800;box-shadow:0 10px 24px rgba(0,0,0,.08)}
-.btn.alt{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.24);box-shadow:none}
-.hero-meta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-.meta-chip{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:999px;background:rgba(255,255,255,.08);color:#eff6fc;font-weight:600;font-size:.94rem;border:1px solid rgba(255,255,255,.08)}
-.hero-card{background:linear-gradient(180deg,rgba(255,255,255,.13),rgba(255,255,255,.06));border:1px solid rgba(255,255,255,.14);border-radius:24px;padding:22px;backdrop-filter:blur(6px);box-shadow:0 18px 40px rgba(0,0,0,.12)}
-.hero-card h3{margin:0 0 8px;font-size:1.15rem}
-.hero-card p{font-size:.98rem;color:#d7e4ef;margin:0 0 14px}
-.stat-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
-.stat{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:14px}
-.stat strong{display:block;font-size:1.55rem;line-height:1;color:#fff;margin-bottom:6px}
-.stat span{display:block;color:#d7e3ee;font-size:.92rem}
-.focus-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
-.focus-pill{padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.12);color:#f3f8fc;font-size:.9rem;font-weight:700;border:1px solid rgba(255,255,255,.08)}
-main{padding-bottom:24px}
-section{scroll-margin-top:30px}
-.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:18px;flex-wrap:wrap}
-.section-head h2{margin:4px 0 0}
-.section-head p{margin:0;color:var(--muted);max-width:720px}
-h2{color:#113e64;line-height:1.2;font-size:clamp(1.75rem,3vw,2.2rem)}
-h3{line-height:1.3;margin:0 0 8px}
-.section-block{padding:28px 0}
-.section-alt{background:linear-gradient(180deg,#f9fbfd,#edf3f8);border-top:1px solid #e4ebf1;border-bottom:1px solid #e4ebf1}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px}
-.card,.panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
-.card{display:block;text-decoration:none;color:inherit;transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease}
-.card:hover{transform:translateY(-4px);border-color:#b5c6d8;box-shadow:0 14px 30px rgba(18,58,92,.12)}
-.card img{width:100%;height:240px;object-fit:cover;background:#dde6ee;display:block}
-.info,.panel{padding:22px}
-.tag{display:inline-block;color:#355d7d;background:#edf4fa;padding:7px 10px;border-radius:999px;letter-spacing:.08em}
-.info p,.panel p{color:var(--muted);margin-top:0}
-.more{font-weight:800;color:var(--navy-2)}
-.skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.skill-card{background:#fff;border:1px solid var(--border);border-radius:14px;padding:18px;box-shadow:var(--shadow)}
-.skill-card h3{font-size:1rem;color:var(--navy-2)}
-.skill-card p{margin:8px 0 0;color:var(--muted);font-size:.98rem}
-.panel{margin:12px 0}
-.detail{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(320px,.9fr);gap:26px;align-items:start}
-.detail img,figure img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--border);background:#fff;box-shadow:var(--shadow)}
-figure{margin:16px 0}
-figcaption,.note{color:var(--muted);font-size:.94rem}
-footer{background:#081c30;color:white;margin-top:28px}
-footer a{color:white}
-.tablewrap{overflow-x:auto}
-table{width:100%;border-collapse:collapse;font-size:.96rem;background:#fff;border-radius:12px;overflow:hidden}
-th,td{padding:12px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
-th{background:#eef3f8;color:#103b60}
-.demo{background:#eaf0f5;padding:18px;border-radius:12px;border:1px solid var(--border)}
-.demo label{display:block;margin:10px 0}
-.demo select,.demo input{font:inherit;max-width:100%;padding:7px 8px;border:1px solid #becddd;border-radius:8px}
-.metrics{display:flex;flex-wrap:wrap;gap:12px}.metric{flex:1;min-width:110px;background:white;padding:12px;border-radius:10px;border:1px solid var(--border)}.metric strong{display:block;font-size:1.5rem;color:#103b60}.bar{height:13px;background:#245f85;border-radius:999px;display:inline-block;vertical-align:middle}.redline{border-top:3px solid var(--red)}
-.simple-link{display:inline-block;margin-bottom:10px;color:var(--navy-2);font-weight:700;text-decoration:none}
-.simple-link:hover{text-decoration:underline}
-@media(max-width:900px){.hero{grid-template-columns:1fr}.hero h1{max-width:none}.hero-card{order:2}}
-@media(max-width:700px){.detail{grid-template-columns:1fr}.wrap{padding:20px}nav{padding:12px 20px}.card img{height:220px}.brand strong{font-size:.96rem}.btn{width:100%;justify-content:center;margin-right:0}.hero-meta{flex-direction:column;align-items:flex-start}.stat-grid{grid-template-columns:1fr 1fr}}
+
+
+/* ================================================== */
+/* 02. GENERAL WEBSITE SETTINGS                       */
+/* ================================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+
+    /* Smooth scrolling when clicking navigation links */
+
+    scroll-behavior: smooth;
+}
+
+body {
+
+    background: var(--bg);
+    color: var(--text);
+
+    /* Default website font */
+
+    font-family: Inter, system-ui, -apple-system,
+                 BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+    margin: 0;
+
+    /* Spacing between lines of text */
+
+    line-height: 1.65;
+}
+
+a {
+    color: inherit;
+}
+
+
+/* ================================================== */
+/* 03. HEADER BACKGROUND                               */
+/* ================================================== */
+
+header {
+
+    /* Dark blue gradient */
+
+    background: linear-gradient(
+        120deg,
+        var(--navy),
+        var(--navy-2)
+    );
+
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* Subtle decorative glow in the header */
+
+header::before {
+
+    content: "";
+    position: absolute;
+    inset: auto -10% -25% auto;
+
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle at center,
+        rgba(255, 255, 255, .08),
+        rgba(255, 255, 255, 0) 70%
+    );
+}
+
+
+/* ================================================== */
+/* 04. NAVIGATION BAR                                  */
+/* ================================================== */
+
+nav {
+
+    max-width: 1160px;
+    margin: auto;
+    padding: 14px 26px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 20px;
+    flex-wrap: wrap;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+/* Remove underlines from navigation links */
+
+nav a {
+    text-decoration: none;
+}
+
+
+/* Navigation links on the right side */
+
+nav > div {
+
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+nav > div a {
+
+    color: rgba(255, 255, 255, .92);
+    font-weight: 600;
+}
+
+
+/* Navigation link color when hovering */
+
+nav > div a:hover {
+    color: #fff;
+}
+
+
+/* ================================================== */
+/* 05. ADE ENGINEERING LOGO AND BRAND NAME             */
+/* ================================================== */
+
+.brand {
+
+    display: flex;
+    align-items: center;
+
+    /* Space between logo and brand name */
+
+    gap: 12px;
+
+    letter-spacing: .06em;
+    color: #fff;
+}
+
+
+.brand img {
+
+    /* Logo dimensions */
+
+    width: 56px;
+    height: 56px;
+
+    /* Preserve the logo's original proportions */
+
+    object-fit: contain;
+
+    border-radius: 12px;
+    background: rgba(255, 255, 255, .06);
+}
+
+
+/* ADE ENGINEERING text size */
+
+.brand strong {
+    font-size: 1.05rem;
+}
+
+
+/* ================================================== */
+/* 06. OVERALL WEBSITE WIDTH AND SPACING               */
+/* ================================================== */
+
+.wrap {
+
+    /* Maximum width of website content */
+
+    max-width: 1160px;
+
+    /* Center content horizontally */
+
+    margin: auto;
+
+    /* Vertical and horizontal padding */
+
+    padding: 28px 26px;
+}
+
+
+/* ================================================== */
+/* 07. HERO SECTION - TOP INTRODUCTION                 */
+/* ================================================== */
+
+.hero {
+
+    display: grid;
+
+    /* Left introduction and right information card */
+
+    grid-template-columns:
+        minmax(0, 1.2fr)
+        minmax(320px, .85fr);
+
+    /* Space between the two columns */
+
+    gap: 34px;
+
+    align-items: center;
+
+    padding-top: 38px;
+    padding-bottom: 54px;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+/* Large main heading */
+
+.hero h1 {
+
+    /* Minimum, responsive and maximum font size */
+
+    font-size: clamp(38px, 6vw, 64px);
+
+    line-height: 1.02;
+    letter-spacing: -.03em;
+
+    margin: 12px 0 18px;
+
+    /* Controls how quickly the heading wraps */
+
+    max-width: 10ch;
+}
+
+
+/* Introduction paragraphs */
+
+.hero p {
+
+    max-width: 720px;
+    color: #dbe6ef;
+
+    font-size: 1.08rem;
+
+    margin: 0 0 16px;
+}
+
+
+/* Small uppercase section labels */
+
+.eyebrow,
+.tag {
+
+    font-size: .78rem;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    font-weight: 800;
+}
+
+
+.hero .eyebrow {
+    color: #b7d2ea;
+}
+
+
+/* ================================================== */
+/* 08. WEBSITE BUTTONS                                 */
+/* ================================================== */
+
+.btn {
+
+    display: inline-flex;
+    align-items: center;
+
+    gap: 8px;
+
+    /* Button height and width padding */
+
+    padding: 12px 20px;
+
+    background: #fff;
+    color: var(--navy);
+
+    border: 1px solid rgba(255, 255, 255, .22);
+
+    /* Button corner roundness */
+
+    border-radius: 12px;
+
+    margin: 12px 10px 0 0;
+
+    text-decoration: none;
+    font-weight: 800;
+
+    box-shadow: 0 10px 24px rgba(0, 0, 0, .08);
+}
+
+
+/* Secondary, transparent button */
+
+.btn.alt {
+
+    background: rgba(255, 255, 255, .08);
+    color: #fff;
+
+    border-color: rgba(255, 255, 255, .24);
+
+    box-shadow: none;
+}
+
+
+/* ================================================== */
+/* 09. EDUCATION AND SKILL LABELS                       */
+/* ================================================== */
+
+.hero-meta {
+
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 12px;
+    margin-top: 22px;
+}
+
+
+.meta-chip {
+
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 10px 14px;
+
+    /* Large radius creates pill-shaped labels */
+
+    border-radius: 999px;
+
+    background: rgba(255, 255, 255, .08);
+    color: #eff6fc;
+
+    font-weight: 600;
+    font-size: .94rem;
+
+    border: 1px solid rgba(255, 255, 255, .08);
+}
+
+
+/* ================================================== */
+/* 10. AT A GLANCE CARD                                */
+/* ================================================== */
+
+.hero-card {
+
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, .13),
+        rgba(255, 255, 255, .06)
+    );
+
+    border: 1px solid rgba(255, 255, 255, .14);
+
+    border-radius: 24px;
+
+    /* Space inside the card */
+
+    padding: 22px;
+
+    backdrop-filter: blur(6px);
+
+    box-shadow: 0 18px 40px rgba(0, 0, 0, .12);
+}
+
+
+.hero-card h3 {
+
+    margin: 0 0 8px;
+    font-size: 1.15rem;
+}
+
+
+.hero-card p {
+
+    font-size: .98rem;
+    color: #d7e4ef;
+
+    margin: 0 0 14px;
+}
+
+
+/* ================================================== */
+/* 11. NUMBERED STATISTIC BOXES                        */
+/* ================================================== */
+
+.stat-grid {
+
+    display: grid;
+
+    /* Two equally sized columns */
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 12px;
+    margin: 18px 0;
+}
+
+
+.stat {
+
+    background: rgba(255, 255, 255, .09);
+
+    border: 1px solid rgba(255, 255, 255, .08);
+    border-radius: 16px;
+
+    padding: 14px;
+}
+
+
+/* Large number inside each statistic box */
+
+.stat strong {
+
+    display: block;
+
+    font-size: 1.55rem;
+    line-height: 1;
+
+    color: #fff;
+
+    margin-bottom: 6px;
+}
+
+
+/* Description below the number */
+
+.stat span {
+
+    display: block;
+
+    color: #d7e3ee;
+    font-size: .92rem;
+}
+
+
+/* ================================================== */
+/* 12. AREAS OF FOCUS LABELS                           */
+/* ================================================== */
+
+.focus-list {
+
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 10px;
+    margin-top: 10px;
+}
+
+
+.focus-pill {
+
+    padding: 8px 12px;
+    border-radius: 999px;
+
+    background: rgba(255, 255, 255, .12);
+    color: #f3f8fc;
+
+    font-size: .9rem;
+    font-weight: 700;
+
+    border: 1px solid rgba(255, 255, 255, .08);
+}
+
+
+/* ================================================== */
+/* 13. MAIN CONTENT AND SECTION HEADINGS               */
+/* ================================================== */
+
+main {
+    padding-bottom: 24px;
+}
+
+
+section {
+    scroll-margin-top: 30px;
+}
+
+
+.section-head {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+
+    gap: 20px;
+    margin-bottom: 18px;
+
+    flex-wrap: wrap;
+}
+
+
+.section-head h2 {
+    margin: 4px 0 0;
+}
+
+
+.section-head p {
+
+    margin: 0;
+
+    color: var(--muted);
+
+    max-width: 720px;
+}
+
+
+/* Main section headings */
+
+h2 {
+
+    color: #113e64;
+    line-height: 1.2;
+
+    font-size: clamp(1.75rem, 3vw, 2.2rem);
+}
+
+
+/* Smaller subsection headings */
+
+h3 {
+
+    line-height: 1.3;
+    margin: 0 0 8px;
+}
+
+
+/* Vertical spacing between main sections */
+
+.section-block {
+    padding: 28px 0;
+}
+
+
+/* Alternate section background */
+
+.section-alt {
+
+    background: linear-gradient(
+        180deg,
+        #f9fbfd,
+        #edf3f8
+    );
+
+    border-top: 1px solid #e4ebf1;
+    border-bottom: 1px solid #e4ebf1;
+}
+
+
+/* ================================================== */
+/* 14. PROJECT CARD GRID                               */
+/* ================================================== */
+
+.grid {
+
+    display: grid;
+
+    /* Automatically determine the number of columns */
+    /* 320px is the preferred minimum card width */
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+
+    /* Space between project cards */
+
+    gap: 22px;
+}
+
+
+/* ================================================== */
+/* 15. PROJECT CARDS AND CONTENT PANELS                */
+/* ================================================== */
+
+.card,
+.panel {
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+
+    overflow: hidden;
+
+    box-shadow: var(--shadow);
+}
+
+
+.card {
+
+    display: block;
+    text-decoration: none;
+    color: inherit;
+
+    /* Smooth animation when hovering */
+
+    transition:
+        transform .18s ease,
+        box-shadow .18s ease,
+        border-color .18s ease;
+}
+
+
+/* Card appearance when hovering */
+
+.card:hover {
+
+    /* Move the card slightly upward */
+
+    transform: translateY(-4px);
+
+    border-color: #b5c6d8;
+
+    box-shadow: 0 14px 30px rgba(18, 58, 92, .12);
+}
+
+
+/* ================================================== */
+/* 16. HOMEPAGE PROJECT PICTURES                       */
+/* ================================================== */
+
+.card img {
+
+    /* Picture width follows the project card */
+
+    width: 100%;
+
+    /* Change this to make homepage pictures taller */
+
+    height: 240px;
+
+    /* cover = fill the space, potentially crop image */
+    /* contain = show the entire image without cropping */
+
+    object-fit: cover;
+
+    background: #dde6ee;
+
+    display: block;
+}
+
+
+/* ================================================== */
+/* 17. PROJECT CARD TEXT AND STATUS LABELS             */
+/* ================================================== */
+
+.info,
+.panel {
+
+    /* Space between text and container edges */
+
+    padding: 22px;
+}
+
+
+/* Project completion and category labels */
+
+.tag {
+
+    display: inline-block;
+
+    color: #355d7d;
+    background: #edf4fa;
+
+    padding: 7px 10px;
+
+    border-radius: 999px;
+
+    letter-spacing: .08em;
+}
+
+
+/* Project description text */
+
+.info p,
+.panel p {
+
+    color: var(--muted);
+    margin-top: 0;
+}
+
+
+/* Explore project link */
+
+.more {
+
+    font-weight: 800;
+    color: var(--navy-2);
+}
+
+
+/* ================================================== */
+/* 18. TECHNICAL SKILLS SECTION                         */
+/* ================================================== */
+
+.skill-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 16px;
+}
+
+
+.skill-card {
+
+    background: #fff;
+
+    border: 1px solid var(--border);
+    border-radius: 14px;
+
+    padding: 18px;
+
+    box-shadow: var(--shadow);
+}
+
+
+.skill-card h3 {
+
+    font-size: 1rem;
+    color: var(--navy-2);
+}
+
+
+.skill-card p {
+
+    margin: 8px 0 0;
+
+    color: var(--muted);
+    font-size: .98rem;
+}
+
+
+/* ================================================== */
+/* 19. INDIVIDUAL PROJECT PAGE LAYOUT                  */
+/* ================================================== */
+
+.panel {
+
+    /* Vertical space between white content panels */
+
+    margin: 12px 0;
+}
+
+
+.detail {
+
+    display: grid;
+
+    /* Left column = project description */
+    /* Right column = project pictures */
+
+    grid-template-columns:
+        minmax(0, 1.2fr)
+        minmax(320px, .9fr);
+
+    gap: 26px;
+
+    align-items: start;
+}
+
+
+/* Pictures inside individual project pages */
+
+.detail img,
+figure img {
+
+    max-width: 100%;
+
+    /* Maintain the original picture proportions */
+
+    height: auto;
+
+    border-radius: 12px;
+
+    border: 1px solid var(--border);
+
+    background: #fff;
+
+    box-shadow: var(--shadow);
+}
+
+
+figure {
+    margin: 16px 0;
+}
+
+
+/* Image captions and additional notes */
+
+figcaption,
+.note {
+
+    color: var(--muted);
+    font-size: .94rem;
+}
+
+
+/* ================================================== */
+/* 20. WEBSITE FOOTER                                  */
+/* ================================================== */
+
+footer {
+
+    background: #081c30;
+    color: white;
+
+    margin-top: 28px;
+}
+
+
+footer a {
+    color: white;
+}
+
+
+/* ================================================== */
+/* 21. TABLE DESIGN                                    */
+/* ================================================== */
+
+/* Allows wide tables to scroll horizontally */
+
+.tablewrap {
+    overflow-x: auto;
+}
+
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    font-size: .96rem;
+
+    background: #fff;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+}
+
+
+/* Table cells and headings */
+
+th,
+td {
+
+    padding: 12px;
+
+    border-bottom: 1px solid var(--border);
+
+    text-align: left;
+    vertical-align: top;
+}
+
+
+/* Table heading background and text color */
+
+th {
+
+    background: #eef3f8;
+    color: #103b60;
+}
+
+
+/* ================================================== */
+/* 22. INTERACTIVE ENGINEERING DEMONSTRATIONS          */
+/* ================================================== */
+
+.demo {
+
+    background: #eaf0f5;
+
+    padding: 18px;
+
+    border-radius: 12px;
+
+    border: 1px solid var(--border);
+}
+
+
+/* Labels for interactive input fields */
+
+.demo label {
+
+    display: block;
+    margin: 10px 0;
+}
+
+
+/* Dropdown menus and number input boxes */
+
+.demo select,
+.demo input {
+
+    font: inherit;
+
+    max-width: 100%;
+
+    padding: 7px 8px;
+
+    border: 1px solid #becddd;
+    border-radius: 8px;
+}
+
+
+/* ================================================== */
+/* 23. DASHBOARD METRICS AND BAR CHARTS                */
+/* ================================================== */
+
+.metrics {
+
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 12px;
+}
+
+
+/* Individual metric display box */
+
+.metric {
+
+    flex: 1;
+
+    min-width: 110px;
+
+    background: white;
+
+    padding: 12px;
+
+    border-radius: 10px;
+
+    border: 1px solid var(--border);
+}
+
+
+/* Large calculated values */
+
+.metric strong {
+
+    display: block;
+
+    font-size: 1.5rem;
+    color: #103b60;
+}
+
+
+/* Horizontal bars used in the Power BI demonstration */
+
+.bar {
+
+    height: 13px;
+
+    background: #245f85;
+
+    border-radius: 999px;
+
+    display: inline-block;
+    vertical-align: middle;
+}
+
+
+/* Red accent line above a content panel */
+
+.redline {
+    border-top: 3px solid var(--red);
+}
+
+
+/* ================================================== */
+/* 24. SIMPLE TEXT LINKS                               */
+/* ================================================== */
+
+.simple-link {
+
+    display: inline-block;
+
+    margin-bottom: 10px;
+
+    color: var(--navy-2);
+
+    font-weight: 700;
+    text-decoration: none;
+}
+
+
+.simple-link:hover {
+    text-decoration: underline;
+}
+
+
+/* ================================================== */
+/* 25. TABLET AND SMALL COMPUTER SCREEN SETTINGS       */
+/* ================================================== */
+
+/* These settings apply below 900px screen width */
+
+@media (max-width: 900px) {
+
+
+    /* Stack the introduction and At a Glance card */
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Remove the heading width restriction */
+
+    .hero h1 {
+        max-width: none;
+    }
+
+
+    /* Position the At a Glance card below the intro */
+
+    .hero-card {
+        order: 2;
+    }
+
+}
+
+
+/* ================================================== */
+/* 26. MOBILE PHONE SETTINGS                           */
+/* ================================================== */
+
+/* These settings apply below 700px screen width */
+
+@media (max-width: 700px) {
+
+
+    /* Stack project descriptions and pictures */
+
+    .detail {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Reduce outer website spacing */
+
+    .wrap {
+        padding: 20px;
+    }
+
+
+    /* Reduce navigation bar spacing */
+
+    nav {
+        padding: 12px 20px;
+    }
+
+
+    /* Homepage picture height on phones */
+
+    .card img {
+        height: 220px;
+    }
+
+
+    /* Smaller ADE Engineering brand text */
+
+    .brand strong {
+        font-size: .96rem;
+    }
+
+
+    /* Make buttons fill the available screen width */
+
+    .btn {
+
+        width: 100%;
+
+        justify-content: center;
+
+        margin-right: 0;
+    }
+
+
+    /* Stack education and skill labels */
+
+    .hero-meta {
+
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+
+    /* Keep statistic boxes in two columns */
+
+    .stat-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+
+/* ================================================== */
+/* END OF WEBSITE STYLESHEET                           */
+/* ================================================== */

@@ -3,3 +3,5 @@ Upload the contents of this ZIP to the root of Andrey-Dron-Engineering.github.io
 
 VERSION 4 REPORT GALLERY
 The Power BI gallery is in analytics.html. Each collection includes a flattened, newly reconstructed redacted layout PDF and individual JPG previews. Do not upload the original reports from the work archive: the folders named Power BI and Power BI - Censored contain identical PDFs with visible company data. Replace these portfolio versions only with reports cleared for public distribution and correctly redacted. Commit updates to main; the website address and QR code remain unchanged.
+
+V5: see CHANGELOG.txt for public release review warning and five obsolete V4 PDFs to remove. Actual PNGs and PDFs are supplied assets, not generated examples.

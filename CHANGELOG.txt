@@ -1,24 +1,22 @@
-ADE ENGINEERING PORTFOLIO - VERSION 4
-Base: user-supplied GitHub repository ZIP (Andrey-Dron-Engineering.github.io-main.zip).
+ADE ENGINEERING PORTFOLIO — VERSION 5
+Base: V4, which preserved the user-supplied GitHub repository edits.
 
-ADDED
-- Power BI report gallery on analytics.html: five collections, 12 preview pages, open/download PDF and expand-to-preview functionality.
-- Five newly reconstructed redacted layout PDFs and 12 matching JPG previews. These are NOT original Power BI exports; all underlying internal data is withheld. The previously supplied Power BI and Power BI - Censored files are byte-identical and disclose internal information. Original files are not included.
-- This changelog.
+ADDED / CHANGED
+- Five actual supplied Power BI PDFs (byte-identical to the files in Power BI - Censored), 12 page previews directly rendered from these exports. No synthetic dashboard images or fictional dashboard demonstration.
+- Individual report pages labeled warranty overview, focused warranty review, and manufacturing test analysis where applicable.
+- Ten actual supplied censored PNG application screenshots, with full-size links and cropped top-of-screen previews; developed, outlined and placeholder modules separately labeled. First Test Only screenshot not included because absent from the censored folder.
+- Homepage warranty/FPY project thumbnail uses actual application screenshot preview.
+- Retained educational FPY calculator and wind calculator, existing text and assets except the relevant gallery descriptions. 
 
-MODIFIED
-- analytics.html: appended report gallery before interactive demonstration. All pre-existing content and code retained.
-- style.css: appended gallery-specific styles; existing rules retained.
-- wind.html: removed duplicate Engineering principles wrapper/heading and orphan closing tags; preserved all engineering content and calculator code.
-- UPDATE-GUIDE.txt: appended V4 report maintenance instructions.
+IMPORTANT BEFORE PUBLIC UPLOAD
+The supplied Power BI - Censored PDFs are byte-identical to the ordinary Power BI PDFs and still visibly contain part numbers, costs, shipment and quality data. The supplied PNGs also have some visible figures. This is a local review package, NOT verified safe for publication. Review and obtain employer permission before uploading any of these assets. No additional censorship applied. 
 
-PRESERVED
-- All other original files byte-for-byte, including index.html and your homepage edits, bike.html, clock.html, prediction.html, quality.html, solar.html, resume.pdf, logo.png, all original project JPGs and README.md.
-- All existing links and interactive demonstrations.
-- Existing QR code and permanent URL: https://andrey-dron-engineering.github.io/
+REMOVE FROM EXISTING GITHUB REPOSITORY IF V4 WAS UPLOADED
+powerbi-alternators-redacted.pdf
+powerbi-electronics-redacted.pdf
+powerbi-generators-redacted.pdf
+powerbi-hydraulics-redacted.pdf
+powerbi-starters-redacted.pdf
+The old preview JPG names are reused, so uploading V5 replaces those images.
 
-REMOVED
-- No website files removed. No need to delete existing GitHub files when installing V4.
-
-PUBLICATION NOTE
-Review the report layouts and obtain any employer approvals required before making them public. The PDF resume includes contact information. The archive contains only website-ready assets, not the confidential original work archive.
+Permanent URL and QR code unchanged: https://andrey-dron-engineering.github.io/

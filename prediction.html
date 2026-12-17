@@ -1,1 +1,336 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Warranty & FPY analytics platform | ADE Engineering</title><link rel="stylesheet" href="style.css"><link rel="icon" href="logo.png"></head><body><header><nav><a class="brand" href="index.html"><img src="logo.png" alt="ADE Engineering logo"><strong>ADE ENGINEERING</strong></a><div><a href="index.html#projects">Projects</a><a href="index.html#experience">Experience</a><a href="resume.pdf">Resume</a><a href="mailto:andreyggpr@gmail.com">Contact</a></div></nav><div class="wrap hero"><span class="eyebrow">Professional prototype · Development stage</span><h1>Warranty & FPY analytics platform</h1><p>A web-based workspace for exploring manufacturing quality and warranty trends.</p></div></header><main class="wrap"><a href="index.html#experience">← Back to portfolio</a><section class="panel"><h2>Project objective</h2><p>I developed a web-based tool to bring first pass yield (FPY) and warranty information together and investigate whether manufacturing quality indicators could help anticipate later warranty trends. Preliminary results were promising, but development ended before the forecasting approach was validated.</p><h2>Documented application modules</h2><div class="tablewrap"><table><thead><tr><th>Module</th><th>Documented state</th></tr></thead><tbody><tr><td>Dashboard</td><td>Quality overview with warranty and manufacturing summaries</td></tr><tr><td>Warranty analysis</td><td>Populated analysis interface with charts and tables</td></tr><tr><td>FPY analysis</td><td>All-test-attempt and first-test-only views documented</td></tr><tr><td>Data import</td><td>Import and data preview interface</td></tr><tr><td>Errors &amp; data quality</td><td>Data quality summaries and issue table</td></tr><tr><td>Part number analysis</td><td>Outlined design</td></tr><tr><td>Claims analysis</td><td>Placeholder</td></tr><tr><td>AI insights &amp; predictions</td><td>Placeholder</td></tr><tr><td>Reports and settings</td><td>Placeholders</td></tr></tbody></table></div></section><section class="panel"><h2>Engineering approach</h2><p>The first-test-only view is distinct from an all-attempt view: retests can change the apparent pass rate, so the denominator and unit of analysis must be explicit. Import and data-quality views help identify issues before using results in analysis. A useful future prediction model would also need time-aligned warranty cohorts and independent validation.</p><h2>Illustrative FPY calculator</h2><p class="note">Interactive teaching example, not company data or a reproduction of the original application.</p><div class="demo"><label>Units first tested <input id="units" type="number" min="1" value="100"></label><label>First-pass units <input id="passed" type="number" min="0" value="85"></label><div class="metric">First pass yield<strong id="fpy">85.0%</strong></div><p>FPY = first-pass units ÷ units first tested × 100.</p></div></section><section class="panel"><h2>Current status and limitations</h2><p>Development prototype, not a production forecasting system. The archive includes populated analysis views and unfinished modules; it does not establish prediction accuracy or verified business savings. Original internal screenshots and data are not published.</p></section><script>function calc(){let n=+document.getElementById('units').value,p=+document.getElementById('passed').value;document.getElementById('fpy').textContent=n>0&&p>=0&&p<=n?(100*p/n).toFixed(1)+'%':'Enter valid counts'}document.querySelectorAll('.demo input').forEach(e=>e.addEventListener('input',calc));</script></main><footer><div class="wrap">Andrey Dron · ADE Engineering · <a href="mailto:andreyggpr@gmail.com">Contact</a></div></footer></body></html>
+
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <title>Warranty &amp; FPY analytics platform | ADE Engineering</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo.png">
+
+</head>
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+
+    <header>
+
+        <nav>
+
+            <a class="brand" href="index.html">
+                <img src="logo.png" alt="ADE Engineering logo">
+                <strong>ADE ENGINEERING</strong>
+            </a>
+
+            <div>
+                <a href="index.html#projects">Projects</a>
+                <a href="index.html#experience">Experience</a>
+                <a href="resume.pdf">Resume</a>
+                <a href="mailto:andreyggpr@gmail.com">Contact</a>
+            </div>
+
+        </nav>
+
+
+        <!-- PROJECT TITLE AND INTRODUCTION -->
+
+        <div class="wrap hero">
+
+            <span class="eyebrow">
+                Professional prototype · Development stage
+            </span>
+
+            <h1>Warranty &amp; FPY analytics platform</h1>
+
+            <p>
+                A web-based workspace for exploring manufacturing quality and warranty trends.
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <!-- MAIN PROJECT CONTENT -->
+
+    <main class="wrap">
+
+        <a href="index.html#experience">← Back to portfolio</a>
+
+
+        <!-- PROJECT OBJECTIVE -->
+
+        <section class="panel">
+
+            <h2>Project objective</h2>
+
+            <p>
+                I developed a web-based tool to bring first pass yield (FPY) and warranty information together and investigate whether manufacturing quality indicators could help anticipate later warranty trends. Preliminary results were promising, but development ended before the forecasting approach was validated.
+            </p>
+
+
+            <!-- DOCUMENTED APPLICATION MODULES -->
+
+            <h2>Documented application modules</h2>
+
+            <div class="tablewrap">
+
+                <table>
+
+                    <!-- TABLE HEADINGS -->
+
+                    <thead>
+
+                        <tr>
+                            <th>Module</th>
+                            <th>Documented state</th>
+                        </tr>
+
+                    </thead>
+
+
+                    <!-- TABLE CONTENTS -->
+
+                    <tbody>
+
+                        <!-- DASHBOARD MODULE -->
+
+                        <tr>
+                            <td>Dashboard</td>
+                            <td>Quality overview with warranty and manufacturing summaries</td>
+                        </tr>
+
+
+                        <!-- WARRANTY ANALYSIS MODULE -->
+
+                        <tr>
+                            <td>Warranty analysis</td>
+                            <td>Populated analysis interface with charts and tables</td>
+                        </tr>
+
+
+                        <!-- FPY ANALYSIS MODULE -->
+
+                        <tr>
+                            <td>FPY analysis</td>
+                            <td>All-test-attempt and first-test-only views documented</td>
+                        </tr>
+
+
+                        <!-- DATA IMPORT MODULE -->
+
+                        <tr>
+                            <td>Data import</td>
+                            <td>Import and data preview interface</td>
+                        </tr>
+
+
+                        <!-- DATA QUALITY MODULE -->
+
+                        <tr>
+                            <td>Errors &amp; data quality</td>
+                            <td>Data quality summaries and issue table</td>
+                        </tr>
+
+
+                        <!-- PART NUMBER ANALYSIS MODULE -->
+
+                        <tr>
+                            <td>Part number analysis</td>
+                            <td>Outlined design</td>
+                        </tr>
+
+
+                        <!-- CLAIMS ANALYSIS MODULE -->
+
+                        <tr>
+                            <td>Claims analysis</td>
+                            <td>Placeholder</td>
+                        </tr>
+
+
+                        <!-- AI AND PREDICTIONS MODULE -->
+
+                        <tr>
+                            <td>AI insights &amp; predictions</td>
+                            <td>Placeholder</td>
+                        </tr>
+
+
+                        <!-- REPORTS AND SETTINGS MODULE -->
+
+                        <tr>
+                            <td>Reports and settings</td>
+                            <td>Placeholders</td>
+                        </tr>
+
+
+                        <!-- ADD ADDITIONAL MODULES ABOVE THIS LINE -->
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- ENGINEERING APPROACH -->
+
+        <section class="panel">
+
+            <h2>Engineering approach</h2>
+
+            <p>
+                The first-test-only view is distinct from an all-attempt view: retests can change the apparent pass rate, so the denominator and unit of analysis must be explicit. Import and data-quality views help identify issues before using results in analysis. A useful future prediction model would also need time-aligned warranty cohorts and independent validation.
+            </p>
+
+
+            <!-- INTERACTIVE FPY CALCULATOR -->
+
+            <h2>Illustrative FPY calculator</h2>
+
+            <p class="note">
+                Interactive teaching example, not company data or a reproduction of the original application.
+            </p>
+
+            <div class="demo">
+
+
+                <!-- INPUT: TOTAL UNITS FIRST TESTED -->
+
+                <label>
+
+                    Units first tested
+
+                    <input
+                        id="units"
+                        type="number"
+                        min="1"
+                        value="100"
+                    >
+
+                </label>
+
+
+                <!-- INPUT: UNITS THAT PASSED FIRST TEST -->
+
+                <label>
+
+                    First-pass units
+
+                    <input
+                        id="passed"
+                        type="number"
+                        min="0"
+                        value="85"
+                    >
+
+                </label>
+
+
+                <!-- CALCULATED FPY RESULT -->
+
+                <div class="metric">
+
+                    First pass yield
+
+                    <strong id="fpy">85.0%</strong>
+
+                </div>
+
+
+                <!-- FPY EQUATION -->
+
+                <p>
+                    FPY = first-pass units ÷ units first tested × 100.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CURRENT STATUS AND LIMITATIONS -->
+
+        <section class="panel">
+
+            <h2>Current status and limitations</h2>
+
+            <p>
+                Development prototype, not a production forecasting system. The archive includes populated analysis views and unfinished modules; it does not establish prediction accuracy or verified business savings. Original internal screenshots and data are not published.
+            </p>
+
+        </section>
+
+
+        <!-- ADD FUTURE PROJECT SECTIONS ABOVE THIS LINE -->
+
+
+        <!-- ================================================== -->
+        <!-- INTERACTIVE FPY CALCULATOR JAVASCRIPT               -->
+        <!-- ================================================== -->
+
+        <script>
+
+            function calc() {
+
+                // Retrieve the number of units first tested
+
+                let n = +document.getElementById('units').value;
+
+
+                // Retrieve the number of first-pass units
+
+                let p = +document.getElementById('passed').value;
+
+
+                // Validate inputs and calculate first pass yield
+
+                document.getElementById('fpy').textContent =
+
+                    n > 0 && p >= 0 && p <= n
+
+                    ? (100 * p / n).toFixed(1) + '%'
+
+                    : 'Enter valid counts';
+
+            }
+
+
+            // Recalculate FPY whenever either input changes
+
+            document.querySelectorAll('.demo input').forEach(
+
+                e => e.addEventListener('input', calc)
+
+            );
+
+        </script>
+
+    </main>
+
+
+    <!-- WEBSITE FOOTER -->
+
+    <footer>
+
+        <div class="wrap">
+
+            Andrey Dron · ADE Engineering ·
+
+            <a href="mailto:andreyggpr@gmail.com">Contact</a>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

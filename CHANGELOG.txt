@@ -1,3 +1,13 @@
+V7 publication precaution: removed five older Power BI PDFs containing uncensored data; supplied censored screenshot galleries remain. Remove old PDFs from GitHub if already uploaded.
+
+V7 updates
+- Widened and shortened homepage header only; responsive layout retained.
+- Added actual alternator dashboard and finished lab thumbnails to internship cards.
+- Capitalized headings and title-style labels.
+- Fixed lab gallery to two columns on desktop, single column on phones; removed screenshot sidebars.
+- Limited gauge image to 350px and centered it.
+- Based on V6 archive; any unprovided later GitHub edits are not included.
+
 V6 updates
 - Updated analytics.html to use the newly supplied censored Power BI screenshots for all five product families.
 - Kept the corresponding Power BI PDF exports in the project folder and linked them from the analytics page.

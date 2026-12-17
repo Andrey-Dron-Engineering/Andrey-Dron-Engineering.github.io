@@ -1254,71 +1254,70 @@ th {
 .card img.application-card-image { object-fit:contain; background:#eef3f8; }
 
 
-
-/* V6: QUALITY PAGE PHOTO GALLERY */
-
+/* ================================================== */
+/* 28. QUALITY LAB PHOTO GALLERY                       */
+/* ================================================== */
 .photo-grid {
-
     display: grid;
-
-    /* Two pictures per row */
     grid-template-columns: repeat(2, minmax(0, 1fr));
-
-    /* Space between pictures */
     gap: 18px;
-
     margin: 18px 0 22px;
 }
-
-
-/* Individual picture containers */
-
 .photo-grid figure {
-
     margin: 0;
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 12px;
     overflow: hidden;
 }
-
-
-/* Picture size and appearance */
-
 .photo-grid img {
-
     display: block;
     width: 100%;
-
-    /* Adjust this to change picture height */
-    height: 350px;
-
-    object-fit: cover;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    background: var(--surface-2);
     border: none;
     box-shadow: none;
     border-radius: 0;
 }
+.photo-grid figcaption { padding: 12px 14px; font-size: .9rem; }
+.gauge-photo { display: block; width: 100%; max-width: 350px; height: auto; margin: auto; }
 
-
-/* Picture captions */
-
-.photo-grid figcaption {
-
-    padding: 12px 14px;
-    font-size: .9rem;
+/* ================================================== */
+/* 29. COMPACT, WIDE HOMEPAGE HEADER (V7)              */
+/* ================================================== */
+.homepage header nav, .homepage header .hero {
+    max-width: 1600px;
+    padding-left: clamp(20px, 3vw, 48px);
+    padding-right: clamp(20px, 3vw, 48px);
 }
-
-
-/* MOBILE PHONE LAYOUT */
-
+.homepage .hero {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 28px;
+    padding-top: 24px;
+    padding-bottom: 30px;
+}
+.homepage .hero h1 { max-width: none; font-size: clamp(36px, 3.5vw, 56px); margin: 8px 0 14px; }
+.homepage .hero p { max-width: none; font-size: 1rem; margin-bottom: 12px; }
+.homepage .hero-meta { margin-top: 14px; gap: 8px; }
+.homepage .meta-chip { padding: 7px 11px; font-size: .86rem; }
+.homepage .hero-card { padding: 18px; border-radius: 18px; }
+.homepage .hero-card p { font-size: .94rem; }
+.homepage .stat-grid { gap: 10px; margin: 12px 0; }
+.homepage .stat { padding: 11px 14px; }
+.homepage .stat span { font-size: .9rem; line-height: 1.4; }
+.homepage .focus-list { gap: 7px; }
+.homepage .focus-pill { padding: 6px 10px; font-size: .82rem; }
+.homepage .btn { margin-top: 5px; }
+.homepage #experience .card img { height: 240px; object-fit: contain; background: var(--surface-2); }
+/* Capitalize headings and title-style labels, not body paragraphs. */
+.focus-pill, .btn, .more, .report-kicker, summary { text-transform: capitalize; }
+@media (max-width: 900px) {
+    .homepage .hero { grid-template-columns: 1fr; }
+}
 @media (max-width: 600px) {
-
-    .photo-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .photo-grid img {
-        height: auto;
-    }
-
+    .photo-grid { grid-template-columns: 1fr; }
+    .homepage #experience .card img { height: 210px; }
+    .homepage .hero h1 { font-size: 36px; }
 }

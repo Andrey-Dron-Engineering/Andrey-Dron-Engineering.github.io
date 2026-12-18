@@ -1,48 +1,23 @@
-V8 updates
-- Based on the current GitHub main branch downloaded December 18, 2026.
-- Added the supplied driveway-light close-up without cropping or replacing the driveway photo.
-- Updated lighting components to include flexible LED filaments, MPPT charging, and underground protective tubing.
-- Excluded ten older, unreferenced Power BI PDF exports (reports and redacted variants); remove them from the live repository if still present.
-- Existing portfolio URL and QR code unchanged.
+V9 — Portfolio wording review
+- Revised the text across all eight pages for a more natural, consistent first-person account of the work.
+- Removed references to development archives, third-party submissions, and unnecessary disclaimer-like wording.
+- Preserved the project images, equations, calculators, gallery links, styling, and latest résumé.
+- Excluded unused historical Power BI PDF exports and the identical uppercase résumé filename.
 
-V7 publication precaution: removed five older Power BI PDFs containing uncensored data; supplied censored screenshot galleries remain. Remove old PDFs from GitHub if already uploaded.
+V8 — Solar lighting
+- Added a close-up of the driveway lights.
+- Expanded the description of the battery, MPPT charge controller, flexible LED filaments, and protective tubing.
 
-V7 updates
-- Widened and shortened homepage header only; responsive layout retained.
-- Added actual alternator dashboard and finished lab thumbnails to internship cards.
-- Capitalized headings and title-style labels.
-- Fixed lab gallery to two columns on desktop, single column on phones; removed screenshot sidebars.
-- Limited gauge image to 350px and centered it.
-- Based on V6 archive; any unprovided later GitHub edits are not included.
+V7 — Layout
+- Widened the home page header and added internship project thumbnails.
+- Adjusted the quality lab photo grid and gauge image size.
+- Standardized headings.
 
-V6 updates
-- Updated analytics.html to use the newly supplied censored Power BI screenshots for all five product families.
-- Kept the corresponding Power BI PDF exports in the project folder and linked them from the analytics page.
-- Updated the analytics page wording to make it clear the gallery uses real supplied screenshots and PDFs, not recreated or AI-generated dashboard fillers.
-- Updated quality.html with a fuller gauge troubleshooting description based on the new notes.
-- Added a cropped gauge photo centered on the instrument.
-- Added four quality lab remodel photos and organized them as a before/during and finished gallery.
-- Appended small style.css additions for the new quality-page photo grid.
+V6/V5 — Project galleries
+- Added Power BI dashboard previews, warranty/FPY application screenshots, and quality lab photos.
+- Organized product-family dashboard pages, application modules, and lab remodel photos.
 
-ADE ENGINEERING PORTFOLIO — VERSION 5
-Base: V4, which preserved the user-supplied GitHub repository edits.
+Publication note
+Older Power BI report exports are not part of this release. Some previous versions contained visible company information. Review the current screenshots and obtain permission before publishing work material; removing files from a new ZIP does not delete existing files or historical versions from GitHub.
 
-ADDED / CHANGED
-- Five actual supplied Power BI PDFs (byte-identical to the files in Power BI - Censored), 12 page previews directly rendered from these exports. No synthetic dashboard images or fictional dashboard demonstration.
-- Individual report pages labeled warranty overview, focused warranty review, and manufacturing test analysis where applicable.
-- Ten actual supplied censored PNG application screenshots, with full-size links and cropped top-of-screen previews; developed, outlined and placeholder modules separately labeled. First Test Only screenshot not included because absent from the censored folder.
-- Homepage warranty/FPY project thumbnail uses actual application screenshot preview.
-- Retained educational FPY calculator and wind calculator, existing text and assets except the relevant gallery descriptions. 
-
-IMPORTANT BEFORE PUBLIC UPLOAD
-The supplied Power BI - Censored PDFs are byte-identical to the ordinary Power BI PDFs and still visibly contain part numbers, costs, shipment and quality data. The supplied PNGs also have some visible figures. This is a local review package, NOT verified safe for publication. Review and obtain employer permission before uploading any of these assets. No additional censorship applied. 
-
-REMOVE FROM EXISTING GITHUB REPOSITORY IF V4 WAS UPLOADED
-powerbi-alternators-redacted.pdf
-powerbi-electronics-redacted.pdf
-powerbi-generators-redacted.pdf
-powerbi-hydraulics-redacted.pdf
-powerbi-starters-redacted.pdf
-The old preview JPG names are reused, so uploading V5 replaces those images.
-
-Permanent URL and QR code unchanged: https://andrey-dron-engineering.github.io/
+Permanent portfolio URL: https://andrey-dron-engineering.github.io/

@@ -1,7 +1,11 @@
-Upload the contents of this ZIP to the root of Andrey-Dron-Engineering.github.io on branch main. Replace matching filenames. Keep index.html and the repository address unchanged. To update a project, edit its HTML file or replace its image. Do not upload source company archives or internal screenshots. Public resume includes your phone and email; confirm you want those public. The QR links to https://andrey-dron-engineering.github.io/ and remains valid while the URL remains active.
+Portfolio maintenance
 
+Upload the contents of the release ZIP to the root of Andrey-Dron-Engineering.github.io on the main branch. Replace matching files.
 
-VERSION 4 REPORT GALLERY
-The Power BI gallery is in analytics.html. Each collection includes a flattened, newly reconstructed redacted layout PDF and individual JPG previews. Do not upload the original reports from the work archive: the folders named Power BI and Power BI - Censored contain identical PDFs with visible company data. Replace these portfolio versions only with reports cleared for public distribution and correctly redacted. Commit updates to main; the website address and QR code remain unchanged.
+The website uses index.html as its home page and resume.pdf for every résumé link. Keep the repository name and URL unchanged to preserve the QR code.
 
-V5: see CHANGELOG.txt for public release review warning and five obsolete V4 PDFs to remove. Actual PNGs and PDFs are supplied assets, not generated examples.
+To update a project, edit its HTML page or replace its image using the same filename.
+
+Confidentiality: Review the Power BI and application screenshots before any public release. Do not publish company source data or older report PDFs without permission and verified redaction. The older report and redacted PDF variants are no longer used by any website page.
+
+Portfolio URL: https://andrey-dron-engineering.github.io/

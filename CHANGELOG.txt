@@ -1,3 +1,10 @@
+V8 updates
+- Based on the current GitHub main branch downloaded December 18, 2026.
+- Added the supplied driveway-light close-up without cropping or replacing the driveway photo.
+- Updated lighting components to include flexible LED filaments, MPPT charging, and underground protective tubing.
+- Excluded ten older, unreferenced Power BI PDF exports (reports and redacted variants); remove them from the live repository if still present.
+- Existing portfolio URL and QR code unchanged.
+
 V7 publication precaution: removed five older Power BI PDFs containing uncensored data; supplied censored screenshot galleries remain. Remove old PDFs from GitHub if already uploaded.
 
 V7 updates
